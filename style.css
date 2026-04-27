@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0a0a0a;
+  color: white;
+}
+
+/* NAV */
+.nav {
+  position: fixed;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  backdrop-filter: blur(10px);
+}
+
+.nav a {
+  margin-left: 20px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.content {
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+.hero span {
+  color: #7c5cff;
+}
+
+.hero p {
+  margin-top: 15px;
+  color: #aaa;
+}
+
+/* GLOW */
+.blur {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, #7c5cff, transparent);
+  filter: blur(120px);
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.primary {
+  background: linear-gradient(45deg, #7c5cff, #00d4ff);
+}
+
+.outline {
+  border: 1px solid #444;
+  margin-left: 10px;
+}
+
+/* WORK */
+.work {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 30px;
+  background: #111;
+  border-radius: 10px;
+  transition: 0.3s;
+  text-decoration: none;
+  color: white;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #181818;
+}
+
+/* CONTACT */
+.contact {
+  padding: 100px 40px;
+  text-align: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
